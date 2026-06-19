@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+
+# Build output
+dist/
+.output/
+.tanstack/
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Video intermediates (final mp4 is committed)
+submission/video/
+
+# Logs / OS
+*.log
+.DS_Store
